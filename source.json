@@ -4,8 +4,13 @@
   "version": "v1.7.0",
   "commit_sha": "ea334bd03cc89b940db6b2daec94d0e0eab47dc0",
   "url": "https://github.com/turbot/steampipe-action-setup",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/turbot/steampipe-action-setup/v1.7.0/sha256-f3bcd63580a1431548ea27c9732eb7d2b26ac5924dcbf7f5b31ca8ad151fd5ee.tar.gz",
+    "sha256": "f3bcd63580a1431548ea27c9732eb7d2b26ac5924dcbf7f5b31ca8ad151fd5ee",
+    "size_bytes": 434745
+  }
 }
